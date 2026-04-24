@@ -1,0 +1,86 @@
+*{
+    padding: 0;
+    box-sizing: content-box;
+    margin: 0;
+
+}
+
+body{
+    font-family: "segoe UI";
+    background-color: #eea69c;
+    color: aliceblue;
+    line-height: 1.6;
+}
+
+.accent{
+    color: azure;
+}
+
+header{
+    background-color: rgba(red, green, blue, alpha);
+    padding: 1rem 4.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0%;
+    z-index: 100;
+    border-bottom: 1px solid #8482dd;
+}
+
+nav a{
+    color: aliceblue;
+    font-size: 0.9rem;
+    text-decoration: none;
+    position: relative;
+    padding-bottom: 4px;
+    transition: color 0.3s;
+}
+
+nav{
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+
+}
+
+nav a:hover{
+    color: brown;
+
+
+}
+
+#about{
+    background-color: #170d12;
+    padding: 6rem 4.5rem;
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    min-height: 70vh;
+}
+
+.hero-kiri{
+    max-width: 550px;
+}
+
+.hero-kiri h2{
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 0.rem;
+    line-height: 1.1;
+}
+
+.hero-kanan img{
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #21262d;
+    transition: border-color 0.3s;
+
+}
+
+.hero-kiri p{
+    font-size: 1.2rem;
+}

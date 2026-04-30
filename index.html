@@ -3,89 +3,212 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Belajar HTML</title>
-    <link href="style.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css">
+    <title>BelajarHTML</title>
 </head>
-<body id="body">
+<body>
+    <!-- Head -->
     <header>
-        <h1>Novanda <span class="accent">.</span></h1>
+        <h1 yanfth <span clas="accent">Novanda.</span></h1>       
         <nav>
-
-            <a href="#about">About</a>
-            <a href="#skill">Skill</a>
-            <a href="#project">Project</a>
-            <a>Contact</a>
-        
+                <a href="#about-me">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#project">Project</a>
+                <a href="#contact">Contact</a>
         </nav>
     </header>
     <main>
-        <section id=about">
+<main>
 
-            <div class=hero-kiri>
+    <!-- Tentang Saya -->
+      <section id="about-me">
+        <div class="hero-kiri">
+          <span class="badge">Available for work</span>
+          <p class="greeting">Halo, I'm</p>
+          <h2>Novanda Hutomo Syah</h2>
+          <p class="role">UI/UX & Graphic Designer</p>
+          <p class="hero-desc">
+            I build clean, performant web applications with modern technologies.
+            Let's turn your ideas into reality.
+          </p>
+          <div class="hero-tombol">
+            <button class="btn-primary">Got a project?</button>
+            <button class="btn-outline">My resume</button>
+          </div>
+        </div>
+        <div class="hero-kanan">
+          <div class="hero-img-wrapper">
+            <img src="foto me.png" alt="me" />
+          </div>
+        </div>
+      </section>
 
-                <h2>About me</h2>
-                <p>Saya novanda hutmo syah putra</p>
-            </div>
-
-            <div class=hero-kanan>
-
-                <img src="UISI.png" width="312px" height="256px">
-            </div>
+      <!-- Riwayat Pendidikan -->
+       <Section>
+        <div class="main-container">
+        <div class="flex-row">
             
-        </section>
-
-        <section id="skill">
-            <h2>skill</h2>
-            <ul>
-                <li>
-                    <img src="" alt="">
-                </li>
-            </ul>
-        </section>
-
-        <section id="project">
-            <h2>My Project</h2>
-
-            <div>
-                <div>
-                    <h4>Pos Project</h4>
-                    <p>Projek Pemusnahan Free fire di indonesia</p>
-                    <a href="https://github.com/"target="_blank">see Project</a>
-                </div>
-                <div>
-                    <h4>Secret Project</h4>
-                    <p>Bukti</p>
-                    <a href="https://ff.garena.com/id/"target="_blank">see Project</a>
-                </div>
-                <div>
-                    <h4>Secret Project</h4>
-                    <p>Kerja</p>
-                    <a href="https://ff.garena.com/id/"target="_blank">see Project</a>
-                </div>
-                <div>
-                    <h4>Secret Project</h4>
-                    <p>L Free fire</p>
-                    <a href="https://ff.garena.com/id/"target="_blank">see Project</a>
-                </div>
+            <div class="column">
+                <div class="section-header">EDUCATION</div>
+                <ul class="timeline">
+                    <li class="timeline-item">
+                        <p class="item-title">(2021 - 2024)</p>
+                        <p class="sub-title">SMK Semen Gresik</p>
+                        <p class="desc">Rekayasa Perangkat Lunak</p>
+                    </li>
+                    <li class="timeline-item">
+                        <p class="item-title">(2024 - Sekarang)</p>
+                        <p class="sub-title">Universitas InternSional Semen Indonesia</p>
+                        <p class="desc">Informatika</p>
+                    </li>
+                </ul>
             </div>
-        </section>
 
-        <section>
-            <h2></h2>
-            <form action=""></form>
-            <div>
-                <label for="Nama"></label>
-                <input type="Nama" type="text" placeholder="Masukkan nama">
+      <!-- Riwayat Pekerjaan -->
+            <div class="column">
+                <div class="section-header">SIWAYAT PEKERJAAN</div>
+                <ul class="timeline">
+                    <li class="timeline-item">
+                        <p class="item-title">Belum Pernah Bekerja</p>
+                  
+                </ul>
             </div>
-            <div>
-                <label for="Pesan"></label>
-                <input type="Pesan" type="text" placeholder="Masukkan Pesan">
+
+        </div>
+    </div>
+       </Section>
+
+    <!-- Project -->
+      <section id="project">
+        <span class="section-label">Portfolio</span>
+        <h2>My Projects</h2>
+        <p class="section-desc">
+          A selection of recent work I've been involved in.
+        </p>
+      </section>
+
+      <!-- My Skil Gue -->
+      <section id="skill">
+        <span class="section-label">Expertise</span>
+        <h2>My Skills</h2>
+        <p class="section-desc">Technologies I work with on a daily basis.</p>
+        <ul>
+          <li>
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+              alt="html" />
+            <p>HTML</p>
+          </li>
+          <li>
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+              alt="css" />
+            <p>CSS</p>
+          </li>
+          <li>
+            <img
+              src="https://cdn-icons-png.flaticon.com/128/5968/5968705.png"
+              alt="javascript" />
+            <p>Figma</p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="contact">
+        <span class="section-label">Get in Touch</span>
+        <h2>Contact Me</h2>
+        <p class="section-desc">
+          Have a question or want to work together? Drop me a message!
+        </p>
+
+        <div class="contact-wrapper">
+          <div class="contact-info">
+            <h3>Let's connect</h3>
+            <div class="info-item">
+              <span class="info-icon">&#9993;</span>
+              <div>
+                <p class="info-label">Email</p>
+                <p>novanda123@example.com</p>
+              </div>
             </div>
-            <button>Kirim Pesan</button>
-        </section>
-        <footer>
-            <p>&copy;Make Money Faster</p>
-        </footer>
+            <div class="info-item">
+              <span class="info-icon">&#9742;</span>
+              <div>
+                <p class="info-label">Phone</p>
+                <p>+62 817 881 2377</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">&#9873;</span>
+              <div>
+                <p class="info-label">Location</p>
+                <p>Gresik, Jawa Timur, Indonesia</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Riwayat Pekerjaan -->
+          <!-- Pesan -->
+          <div class="contact-form">
+            <h3>Send me a message</h3>
+            <form action="">
+              <div>
+                <label for="name">Nama</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Masukkan nama anda" />
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Masukkan email anda" />
+              </div>
+              <div>
+                <label for="message">Pesan</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Masukkan pesan anda"></textarea>
+              </div>
+              <button type="submit">Kirim Pesan</button>
+            </form>
+          </div>
+        </div>
+      </section>
     </main>
-</body>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h3>Novanda<span class="accent">.</span></h3>
+          <p>
+            Graphic Designer based in Gresik, building modern design
+            experiences.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="#about-me">About</a>
+          <a href="#project">Projects</a>
+          <a href="#skill">Skills</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-social">
+          <h4>Follow Me</h4>
+          <a href="#">GitHub</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Novanda. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
 </html>
